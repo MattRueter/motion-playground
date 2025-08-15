@@ -17,7 +17,7 @@ const RotatingElement = () => {
       animate={baseAnimation}
       transition={baseTransition}
     > 
-      <div className="w-20 h-20 bg-slate-400"></div>
+      <div className="w-20 h-20 bg-purple-400"></div>
     </motion.div>
   )
 };

@@ -2,6 +2,7 @@ import './App.css'
 import PulsingElement from './components/basics/Pulse'
 import RotatingElement from './components/basics/Rotate'
 import SlidingElement from './components/basics/Slide'
+import FlippingElement from './components/basics/Flip'
 
 function App() {
   return (
@@ -9,6 +10,7 @@ function App() {
       <section className='my-8 flex flex-col gap-y-20'>
         <h1>Basics</h1>
         <div className='flex justify-evenly p-4 m-4'>
+          <FlippingElement/>
           <SlidingElement/>
           <PulsingElement/>
           <RotatingElement/>
